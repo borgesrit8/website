@@ -80,6 +80,15 @@ const en = {
     title: 'Events',
     viewGallery: 'View Gallery',
 
+    5: {
+      name: 'Rally 6 Cities North of Portugal 2026',
+      location: 'Portugal',
+      date: 'October 2026',
+      description:
+       'Six cities, one weekend, endless gravel. The ERC finale was one to remember.',
+    },
+
+
     1: {
       name: 'Rally Legends Luso-Bussaco 2026',
       location: 'Portugal',

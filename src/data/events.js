@@ -2,8 +2,18 @@ import rllbCover from '../assets/hero/rllbCover.jpg'
 import redCover from '../assets/hero/redCover.jpg'
 import wrcCover from '../assets/hero/wrcCover.jpg'
 import rqfCover from '../assets/hero/rqfCover.jpg' 
+import r6cover from '../assets/hero/r6cover.jpg' 
 
 export const events = [
+
+  {
+      id: 5,
+      name: 'Rally 6 Cities North of Portugal 2026',
+      location: 'Portugal',
+      date: 'October 2026',
+      cover: r6cover,
+      description: 'Six cities, one weekend, endless gravel. The ERC finale was one to remember.',
+    },
 
   {
       id: 1,
