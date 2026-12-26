@@ -61,18 +61,25 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-/* Signature speed-streak motif — thin motion lines evoking a rally car passing */
-.speed-streaks {
-  pointer-events: none;
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
+/* Soft warm glow behind the hero dust */
+.hero-dust-glow {
+  background: radial-gradient(
+    ellipse 70% 34% at 100% 64%,
+    rgba(224, 160, 124, 0.17),
+    rgba(224, 160, 124, 0.06) 50%,
+    transparent
+  );
 }
-.speed-streaks span {
-  position: absolute;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, #d8b46a, transparent);
-  opacity: 0.5;
+
+@media (max-width: 767px) {
+  .hero-dust-glow {
+    background: radial-gradient(
+      ellipse 70% 20% at 100% 74%,
+      rgba(224, 160, 124, 0.17),
+      rgba(224, 160, 124, 0.06) 50%,
+      transparent
+    );
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

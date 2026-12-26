@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { FiCamera, FiHeart, FiWind, FiFlag, FiChevronDown } from 'react-icons/fi'
 import Reveal from '../components/Reveal'
+import HeroDust from '../components/HeroDust'
 import FeaturedCarousel from '../components/FeaturedCarousel'
 import { fadeUp, viewportOnce } from '../hooks/useScrollReveal'
 import { useLanguage } from '../hooks/LanguageContext'
@@ -37,14 +38,7 @@ export default function Home() {
           <div className="absolute inset-0 bg-bg-primary/20" />
         </motion.div>
 
-        <div className="speed-streaks">
-          {[18, 34, 62, 78].map((top, i) => (
-            <span
-              key={i}
-              style={{ top: `${top}%`, left: `${i % 2 === 0 ? -10 : 40}%`, width: '160px', transform: `rotate(-8deg)` }}
-            />
-          ))}
-        </div>
+        <HeroDust />
 
         <motion.div
           style={{ opacity }}
