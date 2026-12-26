@@ -14,7 +14,7 @@ const en = {
   },
 
   home: {
-    heroSubtitle: 'Rally & Motorsport Photographer',
+    heroSubtitle: 'Rally Photographer',
     heroTitle: 'Capturing Speed,',
     heroTitleAccent: 'Creating Memories.',
     viewGallery: 'View Gallery',

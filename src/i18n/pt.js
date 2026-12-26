@@ -15,7 +15,7 @@ const pt = {
   },
 
   home: {
-    heroSubtitle: 'Fotógrafa de Ralis e Automobilismo',
+    heroSubtitle: 'Fotógrafa de Ralis',
     heroTitle: 'Captar a Velocidade,',
     heroTitleAccent: 'Criar Memórias.',
     viewGallery: 'Ver Galeria',

@@ -14,7 +14,7 @@ const fr = {
   },
 
   home: {
-    heroSubtitle: 'Photographe de Rallye et de Sport Automobile',
+    heroSubtitle: 'Photographe de Rallye',
     heroTitle: 'Capturer la Vitesse,',
     heroTitleAccent: 'Créer des Souvenirs.',
     viewGallery: 'Voir la Galerie',

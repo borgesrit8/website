@@ -14,7 +14,7 @@ const de = {
   },
 
   home: {
-    heroSubtitle: 'Rallye- und Motorsportfotografin',
+    heroSubtitle: 'Rallye-Fotografin',
     heroTitle: 'Geschwindigkeit Einfangen,',
     titleAccent: 'etwas Besonderes schaffen.',
     viewGallery: 'Galerie ansehen',

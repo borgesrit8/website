@@ -37,7 +37,9 @@ export default function About() {
         <Reveal delay={0.4} className="grid grid-cols-2 sm:grid-cols-3 gap-8">
           <StatCounter value={14} label={t.about.eventsCovered} />
           <StatCounter value={6} suffix="k+" label={t.about.photosTaken} />
-          <StatCounter value={3} label={t.about.yearsExperience} />
+          <div className="col-span-2 sm:col-span-1">
+            <StatCounter value={3} label={t.about.yearsExperience} />
+          </div>
 
         </Reveal> 
       </div>
