@@ -16,7 +16,7 @@ const de = {
   home: {
     heroSubtitle: 'Rallye-Fotografin',
     heroTitle: 'Geschwindigkeit Einfangen,',
-    titleAccent: 'etwas Besonderes schaffen.',
+    heroTitleAccent: 'Erinnerungen schaffen.',
     viewGallery: 'Galerie ansehen',
     aboutMe: 'Über mich',
 
