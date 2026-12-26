@@ -125,8 +125,8 @@ const en = {
 
     contact: {
   label: 'Contact',
-  title: "Let's create",
-  titleAccent: 'something memorable.',
+  title: 'See you at',
+  titleAccent: 'the next rally?',
   description:
     'Available for rally coverage, motorsport events, editorial work, and collaborations with teams and brands.',
 
