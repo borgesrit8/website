@@ -48,13 +48,13 @@ const en = {
 
   about: {
     label: 'About Me',
-    title: 'Where Speed Meets Emotion',
+    title: 'Emotion in Motion',
 
     paragraph1:
-      'I am a rally photographer and Computer Engineering student, always looking for that split second when speed, light and emotion become one image.',
+      'I am a rally photographer and Computer Engineering student. I have a split second to bring speed, light and emotion together in a single image.',
 
     paragraph2:
-      'Every event is different. Dust, rain, fog or sunshine — I am drawn to the moments when precision meets unpredictability, capturing the genuine emotion that makes rallying unforgettable.',
+      'From dust to fog, from rain to sunshine, every event has its own character. It is when precision gives way to the unexpected that the images that stay with us are born.',
 
     eventsCovered: 'Events Covered',
     photosTaken: 'Photos Taken',

@@ -48,13 +48,13 @@ const fr = {
 
   about: {
     label: 'À propos de moi',
-    title: 'Là où la Vitesse Rencontre l’Émotion',
+    title: 'L’Émotion en Mouvement',
 
     paragraph1:
-      'Je suis photographe de rallye et étudiante en ingénierie informatique, toujours à la recherche de cette fraction de seconde où la vitesse, la lumière et l’émotion ne deviennent qu’une seule image.',
+      'Je suis photographe de rallye et étudiante en ingénierie informatique. J’ai une fraction de seconde pour réunir vitesse, lumière et émotion en une seule image.',
 
     paragraph2:
-      'Chaque épreuve est différente. Poussière, pluie, brouillard ou soleil — je suis attirée par les moments où la précision rencontre l’imprévisibilité, capturant l’émotion authentique qui rend le rallye inoubliable.',
+      'De la poussière au brouillard, de la pluie au soleil, chaque épreuve a son caractère. C’est quand la précision cède à l’imprévu que naissent les images qui restent en mémoire.',
 
     eventsCovered: 'Événements Photographiés',
     photosTaken: 'Photographies Réalisées',

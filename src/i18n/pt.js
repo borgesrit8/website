@@ -49,13 +49,13 @@ const pt = {
 
   about: {
     label: 'Sobre mim',
-    title: 'Onde a Velocidade Encontra a Emoção',
+    title: 'A Emoção em Movimento',
 
     paragraph1:
-      'Sou fotógrafa de ralis e estudante de Engenharia Informática, sempre à procura daquela fração de segundo em que velocidade, luz e emoção se tornam uma só imagem.',
+      'Sou fotógrafa de ralis e estudante de Engenharia Informática. Tenho uma fração de segundo para juntar velocidade, luz e emoção numa só imagem.',
 
     paragraph2:
-      'Cada prova é diferente. Pó, chuva, nevoeiro ou sol — sou atraída pelos momentos em que a precisão encontra a imprevisibilidade, captando a emoção genuína que torna o rali inesquecível.',
+      'Do pó ao nevoeiro, da chuva ao sol, cada prova tem o seu carácter. É quando a precisão cede ao imprevisto que nascem as imagens que ficam na memória.',
 
     eventsCovered: 'Eventos Fotografados',
     photosTaken: 'Fotografias Tiradas',
