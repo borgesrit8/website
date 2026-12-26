@@ -26,19 +26,19 @@ const en = {
     cards: {
       photography: {
         title: 'Photography',
-        text: 'Every image is composed with intention, not simply captured.',
+        text: 'A split second, the right light and an image that stays.',
       },
       emotion: {
         title: 'Emotion',
-        text: 'The adrenaline of competition, translated into images that are felt, not just seen.',
+        text: 'What you feel at the roadside, kept in a photograph.',
       },
       adventure: {
         title: 'Adventure',
-        text: 'From gravel roads to mist-covered mountains — always where the story happens.',
+        text: 'From gravel dust to mountain fog, every road brings a story.',
       },
       motorsport: {
-        title: 'Motorsport',
-        text: 'Years alongside teams and drivers, with genuine respect for true speed.',
+        title: 'Rallying',
+        text: 'Where the drivers’ precision meets the unpredictability of the road.',
       },
     },
 
