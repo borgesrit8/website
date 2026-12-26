@@ -16,7 +16,7 @@ const de = {
   home: {
     heroSubtitle: 'Rallye-Fotografin',
     heroTitle: 'Geschwindigkeit Einfangen,',
-    titleAccent: 'etwas Besonderes schaffen.',
+    heroTitleAccent: 'Erinnerungen schaffen.',
     viewGallery: 'Galerie ansehen',
     aboutMe: 'Über mich',
 
@@ -123,8 +123,8 @@ const de = {
 
   contact: {
   label: 'Kontakt',
-  title: 'Lass uns',
-  titleAccent: 'etwas Besonderes schaffen.',
+  title: 'Sehen wir uns',
+  titleAccent: 'bei der nächsten Rallye?',
   description:
     'Verfügbar für Rallye-Berichterstattung, Motorsportveranstaltungen, redaktionelle Arbeiten und Kooperationen mit Teams und Marken.',
 

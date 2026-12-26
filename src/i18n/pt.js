@@ -125,8 +125,8 @@ const pt = {
 
   contact: {
   label: 'Contacto',
-  title: 'Vamos criar',
-  titleAccent: 'algo memorável.',
+  title: 'Vemo-nos',
+  titleAccent: 'no próximo rali?',
   description:
     'Disponível para cobertura de ralis, eventos de automobilismo, trabalhos editoriais e colaborações com equipas e marcas.',
 

@@ -124,8 +124,8 @@ const fr = {
 
   contact: {
   label: 'Contact',
-  title: 'Créons',
-  titleAccent: 'quelque chose de mémorable.',
+  title: 'On se voit',
+  titleAccent: 'au prochain rallye ?',
   description:
     'Disponible pour la couverture de rallyes, les événements automobiles, les travaux éditoriaux et les collaborations avec des équipes et des marques.',
 
