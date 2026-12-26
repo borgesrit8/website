@@ -14,7 +14,7 @@ const de = {
   },
 
   home: {
-    heroSubtitle: 'Rallye- und Motorsportfotografin',
+    heroSubtitle: 'Rallye-Fotografin',
     heroTitle: 'Geschwindigkeit Einfangen,',
     titleAccent: 'etwas Besonderes schaffen.',
     viewGallery: 'Galerie ansehen',
@@ -26,19 +26,19 @@ const de = {
     cards: {
       photography: {
         title: 'Fotografie',
-        text: 'Jedes Bild wird mit Absicht komponiert, nicht einfach nur aufgenommen.',
+        text: 'Ein Sekundenbruchteil, das richtige Licht und ein Bild, das bleibt.',
       },
       emotion: {
         title: 'Emotion',
-        text: 'Das Adrenalin des Wettbewerbs, übersetzt in Bilder, die man fühlt und nicht nur sieht.',
+        text: 'Was man am Straßenrand fühlt, festgehalten in einem Foto.',
       },
       adventure: {
         title: 'Abenteuer',
-        text: 'Von Schotterstraßen bis zu nebelverhangenen Bergen — immer dort, wo die Geschichte entsteht.',
+        text: 'Vom Staub der Schotterwege bis zum Nebel der Berge: Jeder Weg bringt eine Geschichte mit sich.',
       },
       motorsport: {
-        title: 'Motorsport',
-        text: 'Jahre an der Seite von Teams und Fahrern, mit echtem Respekt vor wahrer Geschwindigkeit.',
+        title: 'Rallye',
+        text: 'Wo die Präzision der Fahrer auf das Unerwartete der Straße trifft.',
       },
     },
 

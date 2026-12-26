@@ -14,7 +14,7 @@ const fr = {
   },
 
   home: {
-    heroSubtitle: 'Photographe de Rallye et de Sport Automobile',
+    heroSubtitle: 'Photographe de Rallye',
     heroTitle: 'Capturer la Vitesse,',
     heroTitleAccent: 'Créer des Souvenirs.',
     viewGallery: 'Voir la Galerie',
@@ -26,19 +26,19 @@ const fr = {
     cards: {
       photography: {
         title: 'Photographie',
-        text: 'Chaque image est composée avec intention, et pas simplement capturée.',
+        text: 'Une fraction de seconde, la bonne lumière et une image qui reste.',
       },
       emotion: {
         title: 'Émotion',
-        text: 'L’adrénaline de la compétition, traduite en images qui se ressentent, pas seulement qui se regardent.',
+        text: 'Ce que l’on ressent au bord de la route, gardé dans une photographie.',
       },
       adventure: {
         title: 'Aventure',
-        text: 'Des routes de terre aux montagnes enveloppées de brouillard — toujours là où l’histoire se déroule.',
+        text: 'De la poussière des pistes au brouillard de la montagne, chaque chemin apporte une histoire.',
       },
       motorsport: {
-        title: 'Sport Automobile',
-        text: 'Des années aux côtés des équipes et des pilotes, avec un véritable respect pour la vraie vitesse.',
+        title: 'Rallye',
+        text: 'Là où la précision des pilotes rencontre l’imprévu de la route.',
       },
     },
 

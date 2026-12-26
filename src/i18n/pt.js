@@ -15,7 +15,7 @@ const pt = {
   },
 
   home: {
-    heroSubtitle: 'Fotógrafa de Ralis e Automobilismo',
+    heroSubtitle: 'Fotógrafa de Ralis',
     heroTitle: 'Captar a Velocidade,',
     heroTitleAccent: 'Criar Memórias.',
     viewGallery: 'Ver Galeria',
@@ -27,19 +27,19 @@ const pt = {
     cards: {
       photography: {
         title: 'Fotografia',
-        text: 'Cada imagem é composta com intenção, não apenas capturada.',
+        text: 'Uma fração de segundo, a luz certa e uma imagem que fica.',
       },
       emotion: {
         title: 'Emoção',
-        text: 'A adrenalina da competição, traduzida em imagens que se sentem, não apenas se veem.',
+        text: 'O que se sente à beira da estrada, guardado numa fotografia.',
       },
       adventure: {
         title: 'Aventura',
-        text: 'Das estradas de terra às montanhas envoltas em nevoeiro — sempre onde a história acontece.',
+        text: 'Do pó da terra ao nevoeiro da serra, cada caminho traz uma história.',
       },
       motorsport: {
-        title: 'Automobilismo',
-        text: 'Anos ao lado de equipas e pilotos, com verdadeiro respeito pela verdadeira velocidade.',
+        title: 'Ralis',
+        text: 'Onde a precisão dos pilotos encontra o imprevisto da estrada.',
       },
     },
 
