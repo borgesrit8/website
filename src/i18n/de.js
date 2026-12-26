@@ -48,13 +48,13 @@ const de = {
 
   about: {
     label: 'Über mich',
-    title: 'Wo Geschwindigkeit auf Emotion trifft',
+    title: 'Emotion in Bewegung',
 
     paragraph1:
-      'Ich bin Rallye-Fotografin und Studentin der Informatik, immer auf der Suche nach diesem Sekundenbruchteil, in dem Geschwindigkeit, Licht und Emotion zu einem einzigen Bild werden.',
+      'Ich bin Rallye-Fotografin und Studentin der Informatik. Mir bleibt ein Sekundenbruchteil, um Geschwindigkeit, Licht und Emotion in einem einzigen Bild zu vereinen.',
 
     paragraph2:
-      'Jede Veranstaltung ist anders. Staub, Regen, Nebel oder Sonnenschein — ich fühle mich zu den Momenten hingezogen, in denen Präzision auf Unberechenbarkeit trifft, und fange die echte Emotion ein, die Rallyes unvergesslich macht.',
+      'Von Staub bis Nebel, von Regen bis Sonnenschein hat jede Veranstaltung ihren eigenen Charakter. Wenn Präzision dem Unerwarteten weicht, entstehen die Bilder, die in Erinnerung bleiben.',
 
     eventsCovered: 'Fotografierte Veranstaltungen',
     photosTaken: 'Aufgenommene Fotos',
